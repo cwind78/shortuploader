@@ -1,0 +1,16 @@
+app:
+  download:
+    images-path: src/main/resources/images
+    videos-path: src/main/resources/videoes
+    speech-path: src/main/resources/speech
+  internal-proxy-url: "https://f73e76934223.ngrok-free.app/"
+
+spring:
+  web:
+    resources:
+      static-locations:
+        - classpath:/resources/images/
+        - classpath:/resources/videoes/
+        - classpath:/resources/speech/
+  mvc:
+    static-path-pattern: /**
